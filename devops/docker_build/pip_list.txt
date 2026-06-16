@@ -120,7 +120,7 @@ pydocstyle==6.3.0
 pyflakes==3.3.2
 PyGithub==1.53
 Pygments==2.19.1
-PyJWT==2.10.1
+PyJWT==2.13.0
 pylint==3.3.7
 pyparsing==3.2.3
 pytest==8.3.5
